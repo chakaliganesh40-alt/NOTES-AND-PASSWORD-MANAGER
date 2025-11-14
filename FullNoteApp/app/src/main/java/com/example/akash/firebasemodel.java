@@ -1,0 +1,1 @@
+public class firebasemodel {public String title; public String content;}
